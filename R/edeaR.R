@@ -31,5 +31,5 @@
 #' @importFrom cli cli_warn cli_abort
 ## usethis namespace: end
 
-globalVariables(c(".", ".order","min_order", "n"))
+globalVariables(c(".", ".order","min_order", "n", "id"))
 NULL
