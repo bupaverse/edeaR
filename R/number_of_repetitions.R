@@ -22,7 +22,7 @@
 #' This metric provides the absolute and relative number of times each resource appears in a repetition.
 #' \item On \code{"resource-activity"} level, this metric provides specific information about which activities and which
 #' resources are involved in the repetitions. For this metric the absolute and relative number of repeat and redo repetitions
-#' is provided. Again, two difierent relative numbers are provided, one relative to the total number of executions of
+#' is provided. Again, two different relative numbers are provided, one relative to the total number of executions of
 #' the activity in the complete log, and one relative to the total number of executions performed by the resource throughout
 #' the complete log.
 #' }

@@ -3,7 +3,7 @@
 #' @description Filter cases where the activity `from` is followed by activity `to` within a certain time `interval`.
 #'
 #' @param interval [`numeric`] vector of length 2: A duration interval. Half open interval can be created using [`NA`].
-#' @param from,to [`character`] vector of length 1: The antecendent and consequent to filter on. Both are [`character`]
+#' @param from,to [`character`] vector of length 1: The antecedent and consequent to filter on. Both are [`character`]
 #' vectors containing exactly one activity identifier.
 #' @param units [`character`] (default `"secs"`): The time unit in which the processing times should be reported. Should be one of the following values:
 #' `"secs"` (default), `"mins"`, `"hours"`, `"days"`, `"weeks"`. See also the `units` argument of [`difftime()`].

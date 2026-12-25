@@ -2,8 +2,8 @@
 #'
 #' @description Filters cases based on the precedence relations between two sets of activities.
 #'
-#' @param antecedents,consequents \code{\link{character}} vector: The set of antecendent and consequent activities.
-#' Both are \code{\link{character}} vectors containing at least one activity identifier. All pairs of antecedents and consequents are turned into seperate precedence rules.
+#' @param antecedents,consequents \code{\link{character}} vector: The set of antecedent and consequent activities.
+#' Both are \code{\link{character}} vectors containing at least one activity identifier. All pairs of antecedents and consequents are turned into separate precedence rules.
 #' @param precedence_type \code{\link{character}} (default \code{"directly_follows"}): When \code{"directly_follows"},
 #' the consequent activity should happen immediately after the antecedent activities.\cr
 #' When \code{"eventually_follows"}, other events are allowed to happen in between.
@@ -13,7 +13,7 @@
 #'
 #' @details
 #' In order to extract a subset of an event log which conforms with a set of precedence rules, one can use the \code{filter_precedence} method.
-#' There are two types of precendence relations which can be tested: activities that should directly follow (\code{"directly_follows"}) each other,
+#' There are two types of precedence relations which can be tested: activities that should directly follow (\code{"directly_follows"}) each other,
 #' or activities that should eventually follow (\code{"eventually_follows"}) each other. The type can be set with the \code{precedence_type} argument.
 #'
 #' Further, the filter requires a vector of one or more \code{antecedents} (containing activity labels), and one or more \code{consequents}.
@@ -96,7 +96,7 @@ filter_precedence.log <- function(log,
 	}
 
 	if(length(antecedents) < 1 || length(consequents) < 1) {
-		stop("No valid antecendent-consequent pairs.")
+		stop("No valid antecedent-consequent pairs.")
 	}
 
 	sequence_pairs <- tibble(pair = paste(rep(antecedents, each = length(consequents)),

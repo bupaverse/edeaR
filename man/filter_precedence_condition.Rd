@@ -36,7 +36,7 @@ filter_precedence_condition(
 \arguments{
 \item{log}{\code{\link[bupaR]{log}}: Object of class \code{\link[bupaR]{log}} or derivatives (\code{\link[bupaR]{grouped_log}}, \code{\link[bupaR]{eventlog}}, \code{\link[bupaR]{activitylog}}, etc.).}
 
-\item{antecedent_condition, consequent_condition}{The antecendent and consequent conditions.}
+\item{antecedent_condition, consequent_condition}{The antecedent and consequent conditions.}
 
 \item{precedence_type}{\code{\link{character}} (default \code{"directly_follows"}): When \code{"directly_follows"},
 the consequent activity should happen immediately after the antecedent activities.\cr
