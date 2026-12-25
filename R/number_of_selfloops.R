@@ -25,7 +25,7 @@
 #' activity instances are also counted as 1.
 #' \item On \code{"activity"} level, the absolute and relative number of self-loops per activity can be an indication for
 #' which activities are causing the most waste in the process.
-#' \item On \code{"resource"} level, this metric can give insights into which resources needs to repeat their work most often
+#' \item On \code{"resource"} level, this metric can give insights into which resources need to repeat their work most often
 #' within a case, or for which resource the work they did should be redone by another resource within the same case.
 #' This metric shows the absolute and relative number of both repeat and redo self-loops for each resource in the log.
 #' \item On \code{"resource-activity"} level, this metric can be used to get an insight in which activities are the most

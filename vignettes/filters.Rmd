@@ -100,7 +100,7 @@ The `filter_endpoints` method filters cases based on the first and last activity
 
 #### Filter precedence
 
-In order to extract a subset of an event log which conforms with a set of precedence rules, one can use the `filter_precedence` method. There are two types of precendence relations which can be tested: activities that should _directly follow_ each other, or activities that should _eventually follow_ each other. The type can be set with the _precedence_type_ argument. Further, the filter requires a vector of one or more antecedents (containing activity labels), and one or more consequents. Finally, also a _filter_method_ argument can be set. This argument is relevant when there is more than one antecedent or consequent. In such a case, you can specify that all possible precedence combinations must be present (_all_), or at least one of them (_one_of).
+In order to extract a subset of an event log which conforms with a set of precedence rules, one can use the `filter_precedence` method. There are two types of precedence relations which can be tested: activities that should _directly follow_ each other, or activities that should _eventually follow_ each other. The type can be set with the _precedence_type_ argument. Further, the filter requires a vector of one or more antecedents (containing activity labels), and one or more consequents. Finally, also a _filter_method_ argument can be set. This argument is relevant when there is more than one antecedent or consequent. In such a case, you can specify that all possible precedence combinations must be present (_all_), or at least one of them (_one_of).
 
 
 #### Filter processing time, throughput time and trace length

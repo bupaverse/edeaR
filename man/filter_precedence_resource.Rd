@@ -50,8 +50,8 @@ filter_precedence_resource(
 \arguments{
 \item{log}{\code{\link[bupaR]{log}}: Object of class \code{\link[bupaR]{log}} or derivatives (\code{\link[bupaR]{grouped_log}}, \code{\link[bupaR]{eventlog}}, \code{\link[bupaR]{activitylog}}, etc.).}
 
-\item{antecedents, consequents}{\code{\link{character}} vector: The set of antecendent and consequent activities.
-Both are \code{\link{character}} vectors containing at least one activity identifier. All pairs of antecedents and consequents are turned into seperate precedence rules.}
+\item{antecedents, consequents}{\code{\link{character}} vector: The set of antecedent and consequent activities.
+Both are \code{\link{character}} vectors containing at least one activity identifier. All pairs of antecedents and consequents are turned into separate precedence rules.}
 
 \item{precedence_type}{\code{\link{character}} (default \code{"directly_follows"}): When \code{"directly_follows"},
 the consequent activity should happen immediately after the antecedent activities.\cr
@@ -71,7 +71,7 @@ When given an object of type \code{\link[bupaR]{grouped_log}}, the filter will b
 The returned log will be grouped on the same variables as the original log.
 }
 \description{
-Filters cases based on the precedence relations between two sets of activities, where both antecendent
+Filters cases based on the precedence relations between two sets of activities, where both antecedent
 and consequent have to be executed by the same resource.
 }
 \section{Methods (by class)}{

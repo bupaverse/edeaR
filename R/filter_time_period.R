@@ -60,7 +60,7 @@ filter_time_period.eventlog <- function(log,
 	#	stop("Arguments start_point and end point are deprecated. Please use interval instead.")
 
 	if(!any(c("POSIXct", "Date") %in% class(interval))) {
-		stop("Start_point should be a date object.")
+		stop("interval should be a date object.")
 	} else if(length(interval) != 2) {
 		stop("interval should be a vector of length 2.")
 	}

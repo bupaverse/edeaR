@@ -1,6 +1,6 @@
 #' @title Filter Precedence Relations with Identical Resources
 #'
-#' @description Filters cases based on the precedence relations between two sets of activities, where both antecendent
+#' @description Filters cases based on the precedence relations between two sets of activities, where both antecedent
 #' and consequent have to be executed by the same resource.
 #'
 #' @inherit filter_precedence params references seealso return
@@ -58,7 +58,7 @@ filter_precedence_resource.eventlog <- function(log,
   }
 
   if(length(antecedents) < 1 || length(consequents) < 1) {
-    cli_abort("No valid antecendent-consequent pairs.")
+    cli_abort("No valid antecedent-consequent pairs.")
   }
 
   # CREATE FLOWS TO BE CHECKED

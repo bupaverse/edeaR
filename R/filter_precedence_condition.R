@@ -2,7 +2,7 @@
 #'
 #' @description Filters cases based on the precedence relations between two sets of activities. For more information, see \code{\link{filter_precedence}}.
 #'
-#' @param antecedent_condition,consequent_condition The antecendent and consequent conditions.
+#' @param antecedent_condition,consequent_condition The antecedent and consequent conditions.
 #'
 #' @inherit filter_precedence params references seealso return
 #'
@@ -59,7 +59,7 @@ filter_precedence_condition.log <- function(log,
 
 	if(!antecedent_condition_specified) {
 		# geen filter gespecifieerd.
-		stop("No antecendent condition specified.")
+		stop("No antecedent condition specified.")
 	} else {
 		antecedent_condition <- enquo(antecedent_condition)
 		error_cond <- FALSE

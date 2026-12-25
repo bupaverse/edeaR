@@ -36,7 +36,7 @@ filter_flow_time(
 \arguments{
 \item{log}{\code{\link[bupaR]{log}}: Object of class \code{\link[bupaR]{log}} or derivatives (\code{\link[bupaR]{grouped_log}}, \code{\link[bupaR]{eventlog}}, \code{\link[bupaR]{activitylog}}, etc.).}
 
-\item{from, to}{\code{\link{character}} vector of length 1: The antecendent and consequent to filter on. Both are \code{\link{character}}
+\item{from, to}{\code{\link{character}} vector of length 1: The antecedent and consequent to filter on. Both are \code{\link{character}}
 vectors containing exactly one activity identifier.}
 
 \item{interval}{\code{\link{numeric}} vector of length 2: A duration interval. Half open interval can be created using \code{\link{NA}}.}
